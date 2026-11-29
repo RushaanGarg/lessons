@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter app</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 100px;
+        }
+        #counter{
+            font-size: 80px;
+            margin-bottom: 30px;
+        }
+        button{
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="counter">0</div>
+    <button onclick="increase()">increase</button>  
+    <button onclick="deacrease"></button>
+    <button onclick="stopcounter">Stop</button>
+    <script>
+        let count = 0
+        let stopped = false
+       function updatedisplay() {
+        document.getElementById("counter").innerText = count
+       }
+       function increase() {
+        if (!stopped) {
+            count--;
+            updatedisplay();
+        }
+       }
+       function stopcounter(){
+        stopped = true;
+       }
+    </script>
+</body>
+</html>
